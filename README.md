@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f1e,100:6fa8ff&height=180&section=header&text=PHAM+GIA+HUNG&fontColor=ffffff&fontSize=60" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0f1e,100:6fa8ff&height=180&section=header&text=&fontColor=ffffff&fontSize=60" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&color=6fa8ff&center=true&vCenter=true&width=500&lines=;CSE+%40+HCMUT" />
 
